@@ -1,0 +1,20 @@
+﻿@page "/movies"
+@model Webrazorpages.Pages.Movies.IndexModel
+@{
+    ViewData["Title"] = "My Movies";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+
+    <h1>@ViewData["Title"]</h1>
+
+        <ul class="list-group">
+            @foreach (var movie in Model.Movies)
+            {
+                <li class="list-group-item">
+                    <a href="/movie/@movie.Permalink">@movie.Name</a>
+                </li>
+               
+            }
+        </ul>
+    

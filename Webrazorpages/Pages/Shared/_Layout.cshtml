@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>@ViewData["Title"]</title>
+            <link href="~/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+            @await RenderSectionAsync("Css", required: false)
+        </head>
+
+        <body>
+
+            <partial name="_Nav" />
+
+            <main class="container">
+
+                @RenderBody()  
+            </main>
+
+            <partial name="_Footer" />
+            
+            <script src="~/lib/bootstrap/js/bootstrap.min.js"></script>
+            @await RenderSectionAsync("Scripts", required: false)
+        </body>
+    </html>

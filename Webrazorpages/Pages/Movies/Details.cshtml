@@ -1,0 +1,11 @@
+﻿@page "/movie/{Permalink}"
+@model Webrazorpages.Pages.Movies.DetailsModel
+@{
+    ViewData["Title"] = Model.Movies.Name;
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>@Model.Movies.Name</h1>
+
+
+<a href="/movies"><button type="submit" class="btn btn-primary">Back</button></a>
